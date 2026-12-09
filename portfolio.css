@@ -31,3 +31,42 @@ body {
   font-style: normal;
   letter-spacing: 0.02em;
 }
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: inherit;
+}
+
+header {
+  & nav ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.35rem 1.15rem;
+    background-color: #202226;
+    padding: 0.65rem 1rem;
+    border-bottom: 1px solid #2c2f34;
+  }
+
+  & nav a {
+    color: #d4d8de;
+    text-decoration: none;
+    font-size: 1.05rem;
+    font-weight: 500;
+    letter-spacing: 0.03em;
+    padding: 0.15rem 0.35rem;
+
+    &:hover,
+    &:focus-visible {
+      color: #ffffff;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+  }
+}
