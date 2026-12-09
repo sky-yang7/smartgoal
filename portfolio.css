@@ -7,3 +7,27 @@
   margin: 0;
   padding: 0;
 }
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #161719;
+  color: #141619;
+  font-family: "Smooch Sans", system-ui, -apple-system, sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 1.35;
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.smooch-sans-portfolio {
+  font-family: "Smooch Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+  letter-spacing: 0.02em;
+}
