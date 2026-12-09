@@ -70,3 +70,8 @@ header {
     }
   }
 }
+
+main > section {
+  position: relative;
+  background-color: #ffffff;
+}
